@@ -1,65 +1,65 @@
 <div align="center">
-
-# Vamsi Krishna
-
-**Full-Stack Engineer · AI Systems Builder**
-
+ 
+<img src="./assets/header.svg" alt="Vamsi Krishna - Full-Stack Engineer and AI Systems Builder" width="100%" />
+ 
+<br/>
+ 
 Building production AI agents that ground every claim and escalate when unsure.
-
+ 
 <br/>
-
+ 
 [Portfolio](https://vamsi-portfolio-website.vercel.app/) &nbsp;·&nbsp; [Resume](https://tinyurl.com/vamsi-krishna-resume) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vamsi-krishna-2a56643b8/) &nbsp;·&nbsp; [Medium](https://medium.com/@VamsiKrishna7221) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/DreamerVK_23/) &nbsp;·&nbsp; [Email](mailto:kvamsi.nellore@gmail.com)
-
+ 
 <br/>
-
+ 
 ![Open to Work](https://img.shields.io/badge/Open_to_work-SDE_%7C_AI_Engineer-2563EB?style=flat-square&labelColor=1E293B)
 ![CGPA](https://img.shields.io/badge/CGPA-8.9_%2F_10-2563EB?style=flat-square&labelColor=1E293B)
 ![Location](https://img.shields.io/badge/Based_in-Andhra_Pradesh,_India-2563EB?style=flat-square&labelColor=1E293B)
 ![Followers](https://img.shields.io/github/followers/Dreamervamsi?label=Followers&style=flat-square&color=2563EB&labelColor=1E293B)
-
+ 
 </div>
-
+ 
 <br/>
-
+ 
 ## About
-
+ 
 B.Tech IT student at **Bapatla Engineering College** (CGPA 8.9/10) who builds full-stack products and AI systems that are reliable enough to ship. I focus on agents that cite their sources, stay within their limits and hand off to a human when they are not confident.
-
+ 
 - 🔭 **Currently working on:** agentic workflows, hybrid RAG pipelines, AI agent safety
 - 🧩 **Exploring:** MCP (Model Context Protocol) architecture
 - 🏅 **Hackathons:** Agentic Arena (Finalist), MindSprint, ByteQuest
 - 💼 **Open to:** SDE and AI Engineer internships / full-time roles
-
+ 
 <br/>
-
+ 
 ## Featured Project
-
+ 
 ### [SME Growth Automation](https://github.com/Dreamervamsi/SME-Growth-Automation)
-
+ 
 Multi-agent system that helps small businesses plan and automate growth. **Finalist at Agentic Arena 2026** (national-level hackathon by TechVerse Solutions).
-
+ 
 - Four specialist agents collaborating through shared memory
 - **40% lower latency** through caching
 - Streaming responses so agent output appears in real time
-
+ 
 `Python` &nbsp; `LangGraph` &nbsp; `Groq` &nbsp; `Streamlit` &nbsp; `Hugging Face` &nbsp; `SQLite`
-
+ 
 <!-- Tip: add 2-3 more projects here in the same format (name, one-line outcome, 2-3 bullets, stack). -->
-
+ 
 <br/>
-
+ 
 ## Achievements
-
+ 
 | | Achievement | Result |
 |:-:|---|---|
 | 🥇 | **Agentic Arena Hackathon** (National) | Finalist, top 50 of 800+ participants |
 | 🏅 | **MindSprint Hackathon** (National) | Top 70 of 600+ participants |
 | 📦 | **Open Source** | 3 published npm packages, 1,000+ combined downloads |
-
+ 
 <br/>
-
+ 
 ## Tech Stack
-
+ 
 <table>
 <tr>
 <td><b>Languages</b></td>
@@ -112,11 +112,11 @@ Multi-agent system that helps small businesses plan and automate growth. **Final
 </td>
 </tr>
 </table>
-
+ 
 <br/>
-
+ 
 ## GitHub Activity
-
+ 
 <div align="center">
 <table>
 <tr>
@@ -135,15 +135,16 @@ Multi-agent system that helps small businesses plan and automate growth. **Final
 </tr>
 </table>
 </div>
-
+ 
 <br/>
-
+ 
 ## Let's Connect
-
+ 
 I'm looking for SDE and AI Engineer roles where I can build agentic systems that hold up in production. The best way to reach me is [email](mailto:kvamsi.nellore@gmail.com) or [LinkedIn](https://www.linkedin.com/in/vamsi-krishna-2a56643b8/).
-
+ 
 <div align="center">
-
-<sub>Build to adapt. Ground every claim. Ship production-grade AI.</sub>
-
+ 
+<img src="./assets/footer.svg" alt="Build to adapt. Ground every claim. Ship production-grade AI." width="100%" />
+ 
 </div>
+ 
