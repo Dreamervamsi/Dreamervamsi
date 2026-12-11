@@ -8,7 +8,7 @@ Building production AI agents that ground every claim and escalate when unsure.
 
 <br/>
 
-[Portfolio](https://vamsi-portfolio-website.vercel.app/) &nbsp;·&nbsp; [Resume](https://tinyurl.com/vamsi-krishna-resume) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vamsi-krishna-2a56643b8/) &nbsp;·&nbsp; [Medium](https://medium.com/@VamsiKrishna7221) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/DreamerVK_23/) &nbsp;·&nbsp; [Email](mailto:kvamsi.nellore@gmail.com)
+[Portfolio](https://vamsi-portfolio-website.vercel.app/) &nbsp;·&nbsp; [Resume](https://drive.google.com/file/d/1lPpavSsk3Tzo5w26PrC_OdfD4gVl7VUJ/view?usp=sharing) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vamsi-krishna-2a56643b8/) &nbsp;·&nbsp; [Medium](https://medium.com/@VamsiKrishna7221) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/DreamerVK_23/) &nbsp;·&nbsp; [Email](mailto:kvamsi.nellore@gmail.com)
 
 <br/>
 
